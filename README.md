@@ -1,5 +1,15 @@
 # KickAndroid
 
+## ⬇️ [Baixar o app (KickAndroid.apk)](https://github.com/eoqferraz/KickAndroid/raw/main/KickAndroid.apk)
+
+**No Fire TV:** abra o app **Downloader**, digite o endereço abaixo e instale:
+
+```
+https://github.com/eoqferraz/KickAndroid/raw/main/KickAndroid.apk
+```
+
+---
+
 Player leve de lives do [Kick](https://kick.com) para **Fire TV e Android TV**, feito para aparelhos
 antigos onde o app oficial não instala, como o Fire TV Stick 4K de 2018 (Fire OS 6, Android 7.1).
 
@@ -21,13 +31,16 @@ Funciona a partir do Android 5.0 (API 21).
 
 ## Instalar
 
-Baixe o APK em [Releases](../../releases) e instale:
+Baixe o [`KickAndroid.apk`](https://github.com/eoqferraz/KickAndroid/raw/main/KickAndroid.apk)
+(sempre a versão mais recente) ou pegue uma versão específica em [Releases](../../releases).
 
-- **No Fire TV, pelo Downloader:** cole o link direto do APK da release.
+- **No Fire TV, pelo Downloader:** digite `https://github.com/eoqferraz/KickAndroid/raw/main/KickAndroid.apk`
+  e o Downloader baixa e abre o instalador. Se pedir, libere "Apps de fontes desconhecidas" para o
+  Downloader em Configurações → Minha Fire TV → Opções do desenvolvedor.
 - **Pelo PC, com ADB:**
   ```sh
   adb connect <ip-do-fire-tv>
-  adb install -r KickTV-v2.0.apk
+  adb install -r KickAndroid.apk
   ```
 
 O APK das releases é assinado com uma chave de desenvolvimento local.

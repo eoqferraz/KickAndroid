@@ -11,9 +11,10 @@ captures/
 # Caminho local do SDK (cada maquina tem o seu)
 local.properties
 
-# APKs vao como Release, nao no codigo
+# APKs: so o KickAndroid.apk da raiz vai no repositorio (download direto)
 *.apk
 *.aab
+!/KickAndroid.apk
 
 # Chaves de assinatura
 *.jks
