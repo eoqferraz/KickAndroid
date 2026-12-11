@@ -1,0 +1,20 @@
+# Gradle / Android Studio
+.gradle/
+build/
+app/build/
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Caminho local do SDK (cada maquina tem o seu)
+local.properties
+
+# APKs vao como Release, nao no codigo
+*.apk
+*.aab
+
+# Chaves de assinatura
+*.jks
+*.keystore
